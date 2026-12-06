@@ -1,4 +1,11 @@
+import streamlit as st
+import random
+
 st.markdown("""
+<style>
+...
+</style>
+""", unsafe_allow_html=True)st.markdown("""
 <style>
 .stApp {
     background: linear-gradient(135deg, #10002b, #240046, #3c096c);
