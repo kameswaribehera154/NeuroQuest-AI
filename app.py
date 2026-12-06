@@ -4,13 +4,7 @@ st.set_page_config(page_title="NeuroQuest-AI", page_icon="🧠", layout="wide")
 
 st.markdown("""
 <style>
-.stApp {
-    background-image: linear-gradient(rgba(16,0,43,0.82), rgba(60,9,108,0.82)), url("https://temanmobil.com/wp-content/uploads/2026/07/first_image-8.jpg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    color: white;
-}
+.stApp { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: white; }
 h1 { text-align: center; font-size: 52px !important; text-shadow: 0 0 20px #ff00ff, 0 0 40px #4361ee; }
 h2, h3, p, label { color: white !important; text-shadow: 1px 1px 5px black; }
 .stButton > button {
@@ -27,11 +21,12 @@ div[data-testid="stSidebar"] { background: linear-gradient(180deg, #10002b, #3c0
 st.title("🧠 NeuroQuest-AI ✨")
 st.markdown("<h3 style='text-align:center;'>🎮 Train Your Brain With Fun Games! 🚀</h3>", unsafe_allow_html=True)
 
-st.image("https://temanmobil.com/wp-content/uploads/2026/07/first_image-8.jpg", caption="🧠 Memory Brain - Train Your Brain!")
+# --- MAIN BANNER - BRAIN BOMMA (Unsplash - Pakka Vasthundi) ---
+st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=1200&q=80", caption="🧠 Memory Brain - Train Your Brain!")
 
 c1, c2, c3 = st.columns(3)
 with c1:
-    st.image("https://temanmobil.com/wp-content/uploads/2026/07/first_image-8.jpg", caption="🧠 Memory")
+    st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80", caption="🧠 Memory")
 with c2:
     st.image("https://images.unsplash.com/photo-1596496181848-3091d4878b24?w=500&q=80", caption="🔢 Numbers")
 with c3:
@@ -40,7 +35,7 @@ with c3:
 game = st.sidebar.selectbox("🎯 Choose Your Game", ["🧠 Memory Challenge", "🔢 Number Pattern", "🧩 Puzzle Challenge"])
 
 if game == "🧠 Memory Challenge":
-    st.image("https://temanmobil.com/wp-content/uploads/2026/07/first_image-8.jpg")
+    st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80")
     st.header("🧠 Memory Challenge ✨")
     memories = ["7391", "58204", "91736", "482917", "603824"]
     if "mem_index" not in st.session_state:
