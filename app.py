@@ -5,8 +5,9 @@ st.set_page_config(page_title="NeuroQuest-AI", page_icon="🧠", layout="wide")
 st.markdown("""
 <style>
 .stApp { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: white; }
-h1 { text-align: center; font-size: 52px !important; text-shadow: 0 0 20px #ff00ff, 0 0 40px #4361ee; }
+h1 { text-align: center; font-size: 55px !important; text-shadow: 0 0 20px #ff00ff, 0 0 40px #4361ee; }
 h2, h3, p, label { color: white !important; text-shadow: 1px 1px 5px black; }
+img { border-radius: 20px !important; border: 3px solid white !important; height: 280px !important; object-fit: cover; }
 .stButton > button {
     background: linear-gradient(90deg, #ff006e, #7209b7, #4361ee);
     color: white; border-radius: 20px; border: 2px solid white;
@@ -21,14 +22,14 @@ div[data-testid="stSidebar"] { background: linear-gradient(180deg, #10002b, #3c0
 st.title("🧠 NeuroQuest-AI ✨")
 st.markdown("<h3 style='text-align:center;'>🎮 Train Your Brain With Fun Games! 🚀</h3>", unsafe_allow_html=True)
 
-# --- KINDHA 3 BOMMALU MATRAMAE ---
+# --- KINDHA 3 PEDDA BOMMALU ---
 c1, c2, c3 = st.columns(3)
 with c1:
-    st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80", caption="🧠 Memory")
+    st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=1000&q=90", caption="🧠 Memory", use_container_width=True)
 with c2:
-    st.image("https://images.unsplash.com/photo-1596496181848-3091d4878b24?w=500&q=80", caption="🔢 Numbers")
+    st.image("https://images.unsplash.com/photo-1596496181848-3091d4878b24?w=1000&q=90", caption="🔢 Numbers", use_container_width=True)
 with c3:
-    st.image("https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500&q=80", caption="🧩 Puzzle")
+    st.image("https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=1000&q=90", caption="🧩 Puzzle", use_container_width=True)
 
 game = st.sidebar.selectbox("🎯 Choose Your Game", ["🧠 Memory Challenge", "🔢 Number Pattern", "🧩 Puzzle Challenge"])
 
