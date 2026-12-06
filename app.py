@@ -21,9 +21,7 @@ div[data-testid="stSidebar"] { background: linear-gradient(180deg, #10002b, #3c0
 st.title("🧠 NeuroQuest-AI ✨")
 st.markdown("<h3 style='text-align:center;'>🎮 Train Your Brain With Fun Games! 🚀</h3>", unsafe_allow_html=True)
 
-# --- MAIN BANNER - BRAIN BOMMA (Unsplash - Pakka Vasthundi) ---
-st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=1200&q=80", caption="🧠 Memory Brain - Train Your Brain!")
-
+# --- KINDHA 3 BOMMALU MATRAMAE ---
 c1, c2, c3 = st.columns(3)
 with c1:
     st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80", caption="🧠 Memory")
@@ -35,7 +33,6 @@ with c3:
 game = st.sidebar.selectbox("🎯 Choose Your Game", ["🧠 Memory Challenge", "🔢 Number Pattern", "🧩 Puzzle Challenge"])
 
 if game == "🧠 Memory Challenge":
-    st.image("https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80")
     st.header("🧠 Memory Challenge ✨")
     memories = ["7391", "58204", "91736", "482917", "603824"]
     if "mem_index" not in st.session_state:
@@ -61,7 +58,6 @@ if game == "🧠 Memory Challenge":
             st.rerun()
 
 elif game == "🔢 Number Pattern":
-    st.image("https://images.unsplash.com/photo-1596496181848-3091d4878b24?w=800&q=80")
     st.header("🔢 Number Pattern ✨")
     patterns = [("2, 4, 6, 8, ?", 10), ("5, 10, 15, 20, ?", 25), ("3, 6, 9, 12, ?", 15), ("1, 4, 9, 16, ?", 25), ("2, 4, 8, 16, ?", 32)]
     if "pat_index" not in st.session_state:
@@ -87,7 +83,6 @@ elif game == "🔢 Number Pattern":
             st.rerun()
 
 elif game == "🧩 Puzzle Challenge":
-    st.image("https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=800&q=80")
     st.header("🧩 Puzzle Challenge ✨")
     puzzles = [("What has keys but cannot open locks?", "keyboard"), ("What has a face and two hands but no arms?", "clock"), ("What gets wetter the more it dries?", "towel"), ("What has a neck but no head?", "bottle"), ("What runs but never walks?", "water")]
     if "puzzle_index" not in st.session_state:
